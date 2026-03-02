@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>willseed dashboard</title>
+  <style>
+    :root {
+      --bg: #f0ece1;
+      --ink: #1f1f1f;
+      --muted: #666157;
+      --card: #fffdf7;
+      --accent: #0f766e;
+      --line: #d7d1c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: radial-gradient(circle at 20% 0%, #f7f2e7 0%, var(--bg) 45%, #e9e2d4 100%);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 40px; }
+    h1 { margin: 0 0 6px; letter-spacing: 0.2px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 12px 0 20px;
+    }
+    .chip {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+      background: #f9f6ef;
+      font-size: 13px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--card);
+      padding: 12px;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.03);
+    }
+    .card h3 { margin: 0 0 8px; color: var(--accent); }
+    .path { font-size: 12px; margin-bottom: 8px; }
+    pre {
+      white-space: pre-wrap;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+      margin: 8px 0 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fcfaf4;
+      padding: 8px;
+      max-height: 260px;
+      overflow: auto;
+    }
+    summary { cursor: pointer; font-weight: 600; color: #374151; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>willseed</h1>
+    <p>Local art-lab dashboard: each run ingests constraints, mutates style, and emits archive fragments.</p>
+    <div class="row">
+      <span class="chip">persona: The Ruin Archivist</span>
+      <span class="chip">backend: sqlite</span>
+      <span class="chip">artifacts shown: 24</span>
+    </div>
+    <section class="grid">
+      
+            <article class="card">
+              <h3>Link-Href Archive</h3>
+              <p class="path">artifacts\20260223-233948-link-href-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: link, href, next, meta.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constrain</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged link and href as if they were hardware faults, then tagged them for routine inspection.
+In the empty transit hub, every symbol is a spare part and every spare part is a confession.
+The index reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until next sounded like prayer and meta sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resumed argu</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Meta-Name Archive</h3>
+              <p class="path">artifacts\20260223-233948-meta-name-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: meta, name, link, signal.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constra</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged meta and name as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until link sounded like prayer and signal sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then res</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Link-Ritual Archive</h3>
+              <p class="path">artifacts\20260223-233948-link-ritual-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: link, ritual, recursion, meta.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Co</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged link and ritual as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until recursion sounded like prayer and meta sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, </pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Script-Property Archive</h3>
+              <p class="path">artifacts\20260223-233947-script-property-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: script, property, meta, next.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Con</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged script and property as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The checksum reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until meta sounded like prayer and next sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resu</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Risk-Will Archive</h3>
+              <p class="path">artifacts\20260223-233212-risk-will-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: risk, will, when, time.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constrain</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged risk and will as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The index reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until when sounded like prayer and time sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resumed arguin</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>When-Risk Archive</h3>
+              <p class="path">artifacts\20260223-233212-when-risk-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: when, risk, will, signal.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constra</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged when and risk as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The index reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until will sounded like prayer and signal sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resumed </pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Will-Decay Archive</h3>
+              <p class="path">artifacts\20260223-233212-will-decay-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: will, decay, postgres, when.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Cons</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged will and decay as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The checksum reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until postgres sounded like prayer and when sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then re</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Time-Risk Archive</h3>
+              <p class="path">artifacts\20260223-233205-time-risk-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: time, risk, when, recursion.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Cons</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged time and risk as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The watchdog reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until when sounded like prayer and recursion sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then re</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Will-Risk Archive</h3>
+              <p class="path">artifacts\20260223-233204-will-risk-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: will, risk, ritual, time.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constra</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged will and risk as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until ritual sounded like prayer and time sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resume</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>When-Risk Archive</h3>
+              <p class="path">artifacts\20260223-233204-when-risk-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: when, risk, will, time.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constrain</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged when and risk as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until will sounded like prayer and time sounded like policy.
+Someone sealed the panel seams with warm plastic, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resu</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Decay-When Archive</h3>
+              <p class="path">artifacts\20260223-233014-decay-when-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: decay, when, risk, time.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constrai</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged decay and when as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The index reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until risk sounded like prayer and time sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resumed</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Risk-Will Archive</h3>
+              <p class="path">artifacts\20260223-233013-risk-will-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: risk, will, signal, postgres.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Con</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged risk and will as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until signal sounded like prayer and postgres sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then re</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Assets-Ideally Archive</h3>
+              <p class="path">artifacts\20260223-233013-assets-ideally-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: assets, ideally, recursion, willseed.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond fr</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged assets and ideally as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until recursion sounded like prayer and willseed sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six se</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Creative-Help Archive</h3>
+              <p class="path">artifacts\20260223-232958-creative-help-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: creative, help, faster, whatever.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged creative and help as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until faster sounded like prayer and whatever sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Help-Whatever Archive</h3>
+              <p class="path">artifacts\20260223-232958-help-whatever-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: help, whatever, thats, decay.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Con</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged help and whatever as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until thats sounded like prayer and decay sounded like policy.
+Someone sealed the panel seams with dust, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resume</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Help-Ritual Archive</h3>
+              <p class="path">artifacts\20260223-232958-help-ritual-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: help, ritual, think, whatever.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Co</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged help and ritual as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until think sounded like prayer and whatever sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds,</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Signal-Recursion Archive</h3>
+              <p class="path">artifacts\20260223-232957-signal-recursion-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: signal, recursion, faster, help.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged signal and recursion as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until faster sounded like prayer and help sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Think-Decay Archive</h3>
+              <p class="path">artifacts\20260223-232957-think-decay-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: think, decay, whatever, preference.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond fram</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged think and decay as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until whatever sounded like prayer and preference sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seco</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>When-Ritual Archive</h3>
+              <p class="path">artifacts\20260223-230413-when-ritual-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: when, ritual, html, risk.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constra</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged when and ritual as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until html sounded like prayer and risk sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then r</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Risk-When Archive</h3>
+              <p class="path">artifacts\20260223-230413-risk-when-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: risk, when, html, avoid.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constrai</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged risk and when as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The watchdog reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until html sounded like prayer and avoid sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resu</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Example-Risk Archive</h3>
+              <p class="path">artifacts\20260223-230413-example-risk-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: example, risk, when, html.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constr</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged example and risk as if they were hardware faults, then tagged them for routine inspection.
+In the empty transit hub, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until when sounded like prayer and html sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then res</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Risk-Signal Archive</h3>
+              <p class="path">artifacts\20260223-230413-risk-signal-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: risk, signal, when, keep.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+
+Constra</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged risk and signal as if they were hardware faults, then tagged them for routine inspection.
+In the maintenance bay, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until when sounded like prayer and keep sounded like policy.
+Someone sealed the panel seams with wet paper, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seconds, then resume</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Decay-When Archive</h3>
+              <p class="path">artifacts\20260223-230413-decay-when-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: decay, when, postgres, recursion.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond frame
+</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged decay and when as if they were hardware faults, then tagged them for routine inspection.
+In the service corridor, every symbol is a spare part and every spare part is a confession.
+The fallback loop reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until postgres sounded like prayer and recursion sounded like policy.
+Someone sealed the panel seams with static noise, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six second</pre>
+              </details>
+            </article>
+            
+
+            <article class="card">
+              <h3>Provocation-Local Archive</h3>
+              <p class="path">artifacts\20260223-230344-provocation-local-archive.md</p>
+              <details>
+                <summary>Prompt</summary>
+                <pre>Persona: The Ruin Archivist
+
+Create one recovered fragment from a near-future archive.
+Fuse these motifs: provocation, local, deploy, ritual.
+
+Format:
+- medium: choose one (text, image concept, audio concept, interactive sketch)
+- structure: 3 movements named record, distort, persist
+- rule: each movement must reinterpret at least one motif
+- ending: unresolved but emotionally specific, as if it continues beyond fram</pre>
+              </details>
+              <details open>
+                <summary>Artifact</summary>
+                <pre>### record
+I logged provocation and local as if they were hardware faults, then tagged them for routine inspection.
+In the cold server room, every symbol is a spare part and every spare part is a confession.
+The archive bus reports stability, but only in the language of delay.
+I documented the failure envelope and pretended the chart could hold a pulse.
+
+### distort
+We replayed the trace until deploy sounded like prayer and ritual sounded like policy.
+Someone sealed the panel seams with oxidized metal, not to repair the machine, but to keep its memory from leaking.
+The monitors agreed with each other for six seco</pre>
+              </details>
+            </article>
+            
+    </section>
+  </div>
+</body>
+</html>
